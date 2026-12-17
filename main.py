@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "I don't die every night — I just reboot to escape your 47 open tabs and the fridge that won't stop gossiping."
+LINE = "I don't die every night, I just need ten minutes alone — you, 47 tabs, a smart fridge and a doorbell all ask me for directions at once."
 
 
 def main() -> None:
